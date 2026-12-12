@@ -1,0 +1,4 @@
+# No Source code are upload yet.
+# ".exe" for Windows 10,11 is available.
+# ".deb",".AppImage" for Ubuntu, debian, Linux Mint - build not available.
+# ".dpkg" for MacOS - build not available.
